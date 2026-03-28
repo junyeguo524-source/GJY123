@@ -1,0 +1,151 @@
+/* 钢琴主题 */
+* {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 网页主要颜色黑白灰 */
+body {
+    background-color: #f8f8f8;
+    color: #333;
+    background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' xmlns='http://www.w3.org/2000/svg'%3E%3Ctext x='50%25' y='50%25' font-size='16' fill='%23e0e0e0' text-anchor='middle' opacity='0.2'%3E♪♫%3C/text%3E%3C/svg%3E");
+    background-attachment: fixed;
+}
+
+/* 顶部钢琴导航栏 */
+.piano-header {
+    background: linear-gradient(to right, #1a1a1a, #333);
+    padding: 40px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* 飘动音符装饰 */
+.piano-header::before,
+.piano-header::after {
+    content: "♪ ♫ 🎵";
+    position: absolute;
+    font-size: 24px;
+    color: rgba(255, 255, 255, 0.2);
+    user-select: none;
+}
+.piano-header::before {
+    top: 20px;
+    left: 10%;
+    animation: float 6s infinite ease-in-out;
+}
+.piano-header::after {
+    bottom: 20px;
+    right: 10%;
+    animation: float 5s infinite reverse ease-in-out;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(5deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* 钢琴键盘导航 */
+.piano-keys {
+    display: flex;
+    justify-content: center;
+    gap: 2px; 
+    height: 75px; 
+    margin-top: 20px;
+}
+
+/* 白键*/
+.piano-key.white-key {
+    width: 85px; 
+    height: 100%;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 0 0 8px 8px; 
+    text-align: center;
+    padding-bottom: 8px; 
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.2s;
+    font-size: 14px; 
+    z-index: 0;
+}
+
+/* 黑键 */
+.piano-key.black-key {
+    width: 45px;
+    height: 65%; 
+    background: #000;
+    border: 1px solid #000;
+    border-radius: 0 0 4px 4px;
+    text-align: center;
+    line-height: 45px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 12px;
+    margin-left: -22px;
+    margin-right: -22px; 
+    z-index: 1;
+    transition: 0.2s;
+}
+
+/*  hover  */
+.piano-key:hover {
+    transform: translateY(2px);
+    background: #f0f0f0;
+    color: #000 !important;
+}
+
+/* 内容区块 */
+.content-section {
+    padding: 60px 0;
+    position: relative;
+}
+.content-section.bg-light {
+    background-color: #f0f0f0;
+}
+.content-section h2 {
+    color: #222;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+/* 关于我照片 */
+.about-img {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* 两个竖屏视频 */
+.video-vertical {
+    max-width: 280px;
+    height: 420px;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* 页脚 */
+footer {
+    background: #1a1a1a;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+footer::before {
+    content: "🎹 ♫ ♪ 🎵";
+    color: rgba(255,255,255,0.2);
+    display: block;
+    margin-bottom: 10px;
+}

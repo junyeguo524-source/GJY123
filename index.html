@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Guo JunYe | Piano & Arrangement</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 语言切换 -->
+<div class="language-switcher position-fixed top-0 end-0 p-3 z-3">
+  <button class="btn btn-sm btn-light me-1" onclick="changeLang('cn')">简</button>
+  <button class="btn btn-sm btn-light me-1" onclick="changeLang('tw')">繁</button>
+  <button class="btn btn-sm btn-light" onclick="changeLang('en')">Eng</button>
+</div>
+
+<!-- 钢琴导航栏 -->
+<header class="piano-header">
+  <div class="container text-center py-4">
+    <h1 class="text-white mb-4"
+        data-lang-en="Welcome to My Music World"
+        data-lang-cn="欢迎来到我的音乐世界"
+        data-lang-tw="歡迎來到我的音樂世界">
+      Welcome to My Music World
+    </h1>
+    <p class="text-white mb-2"
+       data-lang-en="I am a music lover who enjoys playing piano and creating my own arrangements."
+       data-lang-cn="我是一名热爱音乐的学习者，平时喜欢弹奏钢琴，也会自己做一些编曲创作。"
+       data-lang-tw="我是一名熱愛音樂的學習者，平時喜歡彈奏鋼琴，也會自己做一些編曲創作。">
+      I am a music lover who enjoys playing piano and creating my own arrangements.
+    </p>
+    <p class="text-white"
+       data-lang-en="Music has accompanied me for many years and become an important part of my daily life."
+       data-lang-cn="音乐陪伴了我很多年，也成为了我日常生活里很重要的一部分。"
+       data-lang-tw="音樂陪伴了我很多年，也成為了我日常生活裡很重要的一部分。">
+      Music has accompanied me for many years and become an important part of my daily life.
+    </p>
+
+    <div class="piano-keys mt-4">
+      <a href="#home" class="piano-key white-key" data-lang-en="Home" data-lang-cn="首页" data-lang-tw="首頁">Home</a>
+      <a href="#about" class="piano-key black-key" data-lang-en="About" data-lang-cn="关于" data-lang-tw="關於">About</a>
+      <a href="#piano" class="piano-key white-key" data-lang-en="Piano" data-lang-cn="钢琴" data-lang-tw="鋼琴">Piano</a>
+      <a href="#skills" class="piano-key white-key" data-lang-en="Skills" data-lang-cn="技能" data-lang-tw="技能">Skills</a>
+      <a href="#works" class="piano-key black-key" data-lang-en="Works" data-lang-cn="作品" data-lang-tw="作品">Works</a>
+      <a href="#contact" class="piano-key white-key" data-lang-en="Contact" data-lang-cn="联系" data-lang-tw="聯繫">Contact</a>
+    </div>
+  </div>
+</header>
+
+<!-- 首页 -->
+<section id="home" class="py-5 content-section text-center">
+  <div class="container">
+  </div>
+</section>
+
+<!-- 关于我 -->
+<section id="about" class="py-5 bg-light content-section">
+  <div class="container">
+    <h2 class="text-center" data-lang-en="About Me" data-lang-cn="关于我" data-lang-tw="關於我">About Me</h2>
+    <h3 class="text-center mt-2 mb-4 fw-bold"
+        data-lang-en="Guo JunYe"
+        data-lang-cn="郭俊烨"
+        data-lang-tw="郭俊燁">
+      Guo JunYe
+    </h3>
+    <div class="row align-items-center g-5">
+      <div class="col-md-6">
+        <img src="images/photo1.jpg" class="about-img" alt="My Photo">
+      </div>
+      <div class="col-md-6 text-start">
+        <p data-lang-en="I have been learning music since secondary school, with a deep passion for piano performance." data-lang-cn="我从中学开始学习音乐，对钢琴演奏抱有极大的热情。" data-lang-tw="我從中學開始學習音樂，對鋼琴演奏抱有極大的熱情。">I have been learning music since secondary school, with a deep passion for piano performance.</p>
+        <p data-lang-en="In addition to performance, I also specialize in music arrangement, audio production, and daily improvisation creation. I enjoy expressing my emotions and ideas through melodies and chords." data-lang-cn="除了演奏之外，我还擅长音乐编曲、音频制作，以及日常即兴创作，喜欢用旋律和和弦表达自己的情感与想法。" data-lang-tw="除了演奏之外，我還擅長音樂編曲、音頻製作，以及日常即興創作，喜歡用旋律和和弦表達自己的情感與想法。">In addition to performance, I also specialize in music arrangement, audio production, and daily improvisation creation. I enjoy expressing my emotions and ideas through melodies and chords.</p>
+        <p data-lang-en="Music is not just a skill for me, but a way to record life and convey creativity." data-lang-cn="音乐对我而言不仅是一项技能，更是记录生活、传递创意的方式。" data-lang-tw="音樂對我而言不僅是一項技能，更是記錄生活、傳遞創意的方式。">Music is not just a skill for me, but a way to record life and convey creativity.</p>
+      </div>
+    </div>
+    <div class="row mt-5 justify-content-center">
+      <div class="col-md-8">
+        <img src="images/photo2.jpg" class="about-img" alt="Piano Photo">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 钢琴演奏 -->
+<section id="piano" class="py-5 content-section text-center">
+  <div class="container">
+    <h2 data-lang-en="Piano Performance" data-lang-cn="钢琴演奏" data-lang-tw="鋼琴演奏">Piano Performance</h2>
+    <div class="mt-4 mb-5">
+      <h5 class="mb-2"
+          data-lang-en="Classical: Scriabin - Etude Op.8, No.2 (Practice)"
+          data-lang-cn="古典乐曲：斯克里亚宾 — 练习曲 Op.8, No.2（日常练习片段）"
+          data-lang-tw="古典樂曲：斯克里亞賓 — 練習曲 Op.8, No.2（日常練習片段）">
+        古典乐曲：斯克里亚宾 — 练习曲 Op.8, No.2（日常练习片段）
+      </h5>
+      <video controls class="w-100 rounded shadow" style="height:280px; object-fit:contain">
+        <source src="videos/piano_classic.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="row g-4 mt-2">
+      <div class="col-md-6">
+        <h5 class="mb-2"
+            data-lang-en="Faye Wong - 'Fleeting Years' Piano Version"
+            data-lang-cn="王菲《匆匆那年》钢琴版"
+            data-lang-tw="王菲《匆匆那年》鋼琴版">
+          王菲《匆匆那年》钢琴版
+        </h5>
+        <video controls class="video-vertical rounded shadow">
+          <source src="videos/piano_pop1.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="col-md-6">
+        <h5 class="mb-2"
+            data-lang-en="Wei Li An - 'If Can' Piano Performance"
+            data-lang-cn="韦礼安《如果可以》钢琴演奏片段"
+            data-lang-tw="韋禮安《如果可以》鋼琴演奏片段">
+          韦礼安《如果可以》钢琴演奏片段
+        </h5>
+        <video controls class="video-vertical rounded shadow">
+          <source src="videos/piano_pop2.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 音乐创作 -->
+<section id="skills" class="py-5 bg-light content-section text-center">
+  <div class="container">
+    <h2 data-lang-en="Music Creation" data-lang-cn="音乐创作" data-lang-tw="音樂創作">Music Creation</h2>
+    <p class="mt-3" data-lang-en="Music Arrangement | Melody Creation" data-lang-cn="音乐编曲 | 旋律创作" data-lang-tw="音樂編曲 | 旋律創作">Music Arrangement | Melody Creation</p>
+    <div class="row mt-4 g-4">
+      <div class="col-md-4">
+        <h5 data-lang-en="Improvisation 1" data-lang-cn="即兴创作 1" data-lang-tw="即興創作 1">Improvisation 1</h5>
+        <audio controls class="w-100 mt-2">
+          <source src="music/improv1.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <div class="col-md-4">
+        <h5 data-lang-en="Improvisation 2" data-lang-cn="即兴创作 2" data-lang-tw="即興創作 2">Improvisation 2</h5>
+        <audio controls class="w-100 mt-2">
+          <source src="music/improv2.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <div class="col-md-4">
+        <h5 data-lang-en="Improvisation 3" data-lang-cn="即兴创作 3" data-lang-tw="即興創作 3">Improvisation 3</h5>
+        <audio controls class="w-100 mt-2">
+          <source src="music/improv3.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 编曲作品 -->
+<section id="works" class="py-5 content-section text-center">
+  <div class="container">
+    <h2 data-lang-en="My Arrangement Works" data-lang-cn="我的编曲作品" data-lang-tw="我的編曲作品">My Arrangement Works</h2>
+    <p class="mt-2" data-lang-en="Chord Progression | Audio Mixing" data-lang-cn="和弦编配 | 音频混音" data-lang-tw="和弦編配 | 音頻混音">Chord Progression | Audio Mixing</p>
+    <div class="row mt-4 g-4">
+      <div class="col-md-6">
+        <div class="card h-100 shadow">
+          <div class="card-body">
+            <h5 data-lang-en="Original Work 1" data-lang-cn="原创作品 1" data-lang-tw="原創作品 1">Original Work 1</h5>
+            <video controls class="w-100 mt-2 rounded">
+              <source src="videos/work1.mp4" type="video/mp4">
+            </video>
+
+            <!-- 音乐可视化说明 -->
+            <div class="mt-4 text-start">
+              <h6 class="fw-bold" data-lang-en="Music Visualization Notes" data-lang-cn="音乐可视化说明" data-lang-tw="音樂可視化說明">Music Visualization Notes</h6>
+              <ul class="list-unstyled small">
+                <li data-lang-en="• The white audio wave represents that the strings are positioned at the bottom layer." data-lang-cn="• 白色音波代表弦乐位于底层。" data-lang-tw="• 白色音波代表弦樂位於底層。">• The white audio wave represents that the strings are positioned at the bottom layer.</li>
+                <li data-lang-en="• The yellow audio wave indicates the entry of the chorus." data-lang-cn="• 黄色音波代表副歌段落的进入。" data-lang-tw="• 黃色音波代表副歌段落的進入。">• The yellow audio wave indicates the entry of the chorus.</li>
+                <li data-lang-en="• The red ring is the main melody of the electric guitar, which exists throughout the piece." data-lang-cn="• 红色圆环是电吉他主奏旋律，贯穿全曲。" data-lang-tw="• 紅色圓環是電吉他主奏旋律，貫穿全曲。">• The red ring is the main melody of the electric guitar, which exists throughout the piece.</li>
+                <li data-lang-en="• The orange ring is designed as a progress bar, changing as the music plays to show the progress intuitively." data-lang-cn="• 橙色圆环作为进度条，随音乐播放变化，直观展示进度。" data-lang-tw="• 橙色圓環作為進度條，隨音樂播放變化，直觀展示進度。">• The orange ring is designed as a progress bar, changing as the music plays to show the progress intuitively.</li>
+                <li data-lang-en="• Subsequently, each time a new musical instrument or sound effect appears, a corresponding audio wave will emerge, whose presentation depends on changes in the rhythm." data-lang-cn="• 后续每当新乐器或音效出现时，对应音波会浮现，呈现方式随节奏变化。" data-lang-tw="• 後續每當新樂器或音效出現時，對應音波會浮現，呈現方式隨節奏變化。">• Subsequently, each time a new musical instrument or sound effect appears, a corresponding audio wave will emerge, whose presentation depends on changes in the rhythm.</li>
+              </ul>
+            </div>
+
+            <!-- 创作文案 -->
+            <div class="mt-3 text-start" style="min-height:60px">
+              <p class="small" data-lang-en="Night flows over the streets of Shibuya, neon lights turn on one after another, blending pedestrians and light into flowing colors — this pure music was born from the heartbeat of this night walk in Japan.
+With electric guitar as the main melody and bass laying the rhythm, carefully crafted layers with a mixer, no vocal melody throughout, letting the instruments tell the restlessness and tenderness of the urban night. The inspiration comes from the real feeling of walking in Shibuya late at night: colorful neon lights crisscross and flicker, the street has its own rhythm and breath, as if falling into a colorful, vivid and dynamic cyber city dream.
+Although I am not proficient in various physical instruments, I have unlocked thousands of timbre possibilities with the MIDI keyboard, allowing the sound effects of different instruments to collide and blend in the arrangement, truly touching the unique creative charm of arrangement. This is my first attempt at a new style of creation outside the comfort zone of piano pieces. The technique is still immature, but it is full of curiosity and enthusiasm for unknown styles.
+I also specially used music visualization software to match dynamic images for this melody, letting notes jump with the rhythm and colors change with the melody, hoping to bring you a richer and more immersive visual experience beyond hearing.
+Recreate the night of Shibuya with notes, echo the light of neon with light and shadow, may this melody and images take you on a urban wander in the night."
+              data-lang-cn="夜色漫过涩谷的街巷，霓虹次第亮起，将行人与光影揉成流动的色彩 —— 这首纯音乐，便诞生于这场日本夜游的心动瞬间。
+以电吉他为主奏、贝斯铺底律动，依托混音器精心雕琢层次，全程无旋律人声，只让乐器诉说都市夜晚的躁动与温柔。创作灵感，正是深夜漫步涩谷时的真切感受：满目斑斓霓虹交错闪烁，街道自带节奏与呼吸，仿佛坠入一个五彩斑斓、鲜活动感的赛博都市梦境。
+我虽不精通多样实体乐器，却借MIDI 键盘解锁了万千音色可能，让不同乐器的音效在编曲里碰撞融合，真切触碰到编曲独有的创造魅力。这是我跳出钢琴曲的舒适圈，初次尝试的全新风格创作，技法尚显青涩，却满是对未知曲风的好奇与热忱。
+同时，我也特意使用音乐可视化软件为这段旋律搭配动态画面，让音符随节奏跳动、色彩随旋律变化，希望在听觉之外，也能为你带来更丰富、更沉浸的视觉体验。
+用音符复刻涩谷的夜，用光影呼应霓虹的光，愿这段旋律与画面，能带你共赴那场夜色里的都市漫游。"
+              data-lang-tw="夜色漫過澀谷的街巷，霓虹次第亮起，將行人與光影揉成流動的色彩 —— 這首純音樂，便誕生於這場日本夜遊的心動瞬間。
+以電吉他為主奏、貝斯鋪底律動，依託混音器精心雕琢層次，全程無旋律人聲，只讓樂器訴說都市夜晚的躁動與溫柔。創作靈感，正是深夜漫步澀谷時的真切感受：滿目斑斕霓虹交錯閃爍，街道自帶節奏與呼吸，彷彿墜入一個五彩斑斕、鮮活動感的賽博都市夢境。
+我雖不精通多樣實體樂器，卻藉MIDI 鍵盤解鎖了萬千音色可能，讓不同樂器的音效在編曲裡碰撞融合，真切觸碰到編曲獨有的創造魅力。這是我跳出鋼琴曲的舒適圈，初次嘗試的全新風格創作，技法尚顯青澀，卻滿是對未知曲風的好奇與熱忱。
+同時，我也特意使用音樂可視化軟體為這段旋律搭配動態畫面，讓音符隨節奏跳動、色彩隨旋律變化，希望在聽覺之外，也能為你帶來更豐富、更沉浸的視覺體驗。
+用音符複刻澀谷的夜，用光影呼應霓虹的光，願這段旋律與畫面，能帶你共赴那場夜色裡的都市漫遊。">
+                夜色漫过涩谷的街巷，霓虹次第亮起，将行人与光影揉成流动的色彩 —— 这首纯音乐，便诞生于这场日本夜游的心动瞬间。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-6">
+        <div class="card h-100 shadow">
+          <div class="card-body">
+            <h5 data-lang-en="Original Work 2" data-lang-cn="原创作品 2" data-lang-tw="原創作品 2">Original Work 2</h5>
+            <video controls class="w-100 mt-2 rounded">
+              <source src="videos/work2.mp4" type="video/mp4">
+            </video>
+            <div class="mt-3 text-start" style="min-height:60px">
+              <p class="small" data-lang-en="This background music is a collaborative work I completed with a senior composing student in high school. I was mainly responsible for the effects and mixing part, using timbre and layers to set off the emotions of the story.
+The song aims to depict the state of mind of a legendary hero entering his twilight years: sitting quietly and looking back, the golden spears and iron horses, the magnificent waves of his youth, surging through his mind one by one. As time passes, the blood and passion have long since settled into peace, no longer sharp, but those burning pasts and magnificent experiences have never truly faded.
+Even though he is old, he has lived a wonderful enough life. No need to regret, no need to sigh. Having experienced it, he is already complete."
+              data-lang-cn="这首背景音乐，是我高中时与一位作曲学长共同完成的合作作品。我主要负责效果器与混音部分，用音色和层次去烘托故事的情绪。
+乐曲想描绘的，是一位传奇英雄步入暮年的心境：他静坐回望，年轻时的金戈铁马、波澜壮阔一一在脑海中翻涌。岁月流逝，热血与激情早已归于平静，不再锋芒毕露，可那些滚烫的过往、壮阔的经历，从未真正消散。
+纵是年华老去，也曾拥有过足够精彩的一生。不必遗憾，不必叹息，经历过，便已是圆满。"
+              data-lang-tw="這首背景音樂，是我高中時與一位作曲學長共同完成的合作作品。我主要負責效果器與混音部分，用音色和層次去烘托故事的情緒。
+樂曲想描繪的，是一位傳奇英雄步入暮年的心境：他靜坐回望，年輕時的金戈鐵馬、波瀾壯闊一一在腦海中翻湧。歲月流逝，熱血與激情早已歸於平靜，不再鋒芒畢露，可那些滾燙的過往、壯闊的經歷，從未真正消散。
+縱是年華老去，也曾擁有過足夠精彩的一生。不必遺憾，不必嘆息，經歷過，便已是圓滿。">
+                这首背景音乐，是我高中时与一位作曲学长共同完成的合作作品。我主要负责效果器与混音部分，用音色和层次去烘托故事的情绪。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 联系我 -->
+<section id="contact" class="py-5 bg-light content-section text-center">
+  <div class="container">
+    <h2 data-lang-en="Contact Me" data-lang-cn="联系我" data-lang-tw="聯繫我">Contact Me</h2>
+    <div class="mt-4 fs-5">
+      <p class="mb-2">📩 Email: sz2351568543@outlook.com</p>
+      <p>📱 Whatsapp: 66052477</p>
+    </div>
+  </div>
+</section>
+
+<!-- 页脚 -->
+<footer class="text-white text-center py-3">
+  <div class="container">
+    <p data-lang-en="Guo JunYe | Piano & Arrangement" data-lang-cn="郭俊烨 | 钢琴 & 编曲" data-lang-tw="郭俊燁 | 鋼琴 & 編曲">Guo JunYe | Piano & Arrangement</p>
+  </div>
+</footer>
+
+<!-- 语言切换 -->
+<script>
+function changeLang(lang) {
+  document.querySelectorAll('[data-lang-'+lang+']').forEach(el => {
+    el.innerText = el.getAttribute('data-lang-'+lang);
+  });
+}
+</script>
+
+</body>
+</html>
